@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(JWT_SECRET=test MONGODB_URI='' node -e ' *)",
+      "Bash(grep -v \"deprecation\\\\|ExperimentalWarning\\\\|^$\")",
+      "Bash(npm ls *)",
+      "Bash(JWT_SECRET=test node -e ' *)"
+    ]
+  }
+}

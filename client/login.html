@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Log in · Mini Social</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <main class="container narrow">
+    <div class="auth-brand">
+      <div class="brand-mark">Mini Social</div>
+      <span class="brand-sub">A quieter corner of the web</span>
+    </div>
+    <div class="card">
+      <h1>Welcome back.</h1>
+      <p style="margin-bottom: 1.5rem;">Sign in to pick up where you left off.</p>
+      <div id="alert" class="alert"></div>
+      <form id="login-form">
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" name="password" required autocomplete="current-password" />
+        </div>
+        <button type="submit" id="submit-btn" class="primary-btn">Log in</button>
+      </form>
+      <p class="muted-link">New here? <a href="/register.html">Create an account</a></p>
+    </div>
+  </main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

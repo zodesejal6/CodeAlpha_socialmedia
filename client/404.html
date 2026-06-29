@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Not found · Mini Social</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="center-card">
+      <div>
+        <h1>404</h1>
+        <p class="eyebrow" style="margin-bottom: 0.75rem;">Page not found</p>
+        <p>Either the page is gone, or it never was.</p>
+        <p><a href="/">← Back to your journal</a></p>
+      </div>
+    </div>
+  </main>
+  <script src="/js/config.js"></script>
+  <script src="/js/api.js"></script>
+  <script>
+    if (auth.isLoggedIn()) {
+      // Render nav for context, but don't redirect if not logged in.
+      const s = document.createElement('script');
+      s.src = '/js/nav.js';
+      document.body.appendChild(s);
+    }
+  </script>
+</body>
+</html>

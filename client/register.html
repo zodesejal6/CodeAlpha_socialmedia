@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign up · Mini Social</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <main class="container narrow">
+    <div class="auth-brand">
+      <div class="brand-mark">Mini Social</div>
+      <span class="brand-sub">A quieter corner of the web</span>
+    </div>
+    <div class="card">
+      <h1>Make it yours.</h1>
+      <p style="margin-bottom: 1.5rem;">Pick a name, set a password, start writing.</p>
+      <div id="alert" class="alert"></div>
+      <form id="register-form">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" required minlength="3" maxlength="30" autocomplete="username" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" name="password" required minlength="8" autocomplete="new-password" />
+        </div>
+        <button type="submit" id="submit-btn" class="primary-btn">Create account</button>
+      </form>
+      <p class="muted-link">Already have an account? <a href="/login.html">Log in</a></p>
+    </div>
+  </main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/register.js"></script>
+</body>
+</html>
